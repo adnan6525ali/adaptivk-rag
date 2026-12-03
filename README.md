@@ -1,4 +1,4 @@
-# AdaptiveK-RAG — Step 2: RL Agents for Retrieval-Depth Selection
+# AdaptiveK-RAG : RL Agents for Retrieval-Depth Selection
 
 ## Overview
 This project trains Reinforcement Learning (RL) agents to dynamically select the optimal number of retrieved passages (k) in a Retrieval-Augmented Generation (RAG) pipeline. It compares multi-armed bandits (LinUCB) and policy gradient methods (PPO) against a multi-step RL Cascade using Fitted Q-Iteration (FQI), along with traditional baselines.
@@ -9,7 +9,6 @@ This project trains Reinforcement Learning (RL) agents to dynamically select the
 - `results/figures/`: Generated plots (action distribution, learning curves, pareto front, etc.).
 
 ## Dataset & Credits
-* The core notebook and dataset were originally authored by [Friend's Name / Kaggle Handle].
 * The offline table uses BGE embeddings and FAISS indices.
 
 ## How to Run
