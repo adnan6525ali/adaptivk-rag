@@ -1,0 +1,5 @@
+State,dims,Test reward,std
+Full state (40-d),40,0.589,0.0034
+Embedding only (32 + bias),33,0.589,0.0027
+Signals only (7 + bias),8,0.6048,0.0074
+Bias only (= context-free bandit),1,0.5865,0.0

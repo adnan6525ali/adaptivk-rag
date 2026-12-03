@@ -1,0 +1,7 @@
+Method,Δ reward vs best fixed,95% CI low,95% CI high,p (one-sided),Significant
+LinUCB (ours),0.0186,0.004,0.0344,0.0062,yes
+PPO (ours),0.0057,-0.0055,0.0171,0.1642,no
+RL Cascade - FQI (ours),0.0071,-0.017,0.0324,0.2858,no
+Supervised (reward regression),-0.0079,-0.0263,0.0109,0.7944,no
+Supervised (best-k classifier),-0.1719,-0.2149,-0.1287,1.0,no
+Heuristic (top-1 sim),-0.0202,-0.045,0.0049,0.9462,no
